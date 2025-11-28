@@ -4,7 +4,7 @@
 
 ## About
 
-This project is a Spring Boot RESTful API for a fitness application. It is intended to manage test features.
+This project demoes the use of fitness function on a project
 
 ## Building the project
 
